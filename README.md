@@ -18,8 +18,9 @@ Building **zero-tracking, 100% local, zero-subscription** software for developer
 | **SchemaLint VSX** | Open VSX (Cursor / Windsurf / VS Code) | Live in-IDE Google SERP preview, JSON-LD validator & WCAG alt-text linter for HTML/Astro/Vue/Svelte | [Open VSX](https://open-vsx.org/extension/tablesnap-studio/schemalint-seo-preview) · [Website](https://tablesnappro.xyz/schemalint.html) · [Repo](https://github.com/dingrui19961202-web/schemalint-vsx) |
 | **MCPGuard VSX** | Open VSX (Cursor / Windsurf / VS Code) | Static security auditor for MCP servers, `mcp.json`, tool poisoning, prompt injection & command-injection risks | [Open VSX](https://open-vsx.org/extension/tablesnap-studio/mcpguard-ai-security) · [Website](https://tablesnappro.xyz/mcpguard.html) · [Repo](https://github.com/dingrui19961202-web/mcpguard-vsx) |
 | **ContextPack VSX** | Open VSX (Cursor / Windsurf / VS Code) | 1-click pack folders or Git diffs into secret-redacted Claude XML/Markdown prompts with exact token counts & 62% Code Skeleton compression | [Open VSX](https://open-vsx.org/extension/tablesnap-studio/contextpack-ai-context) · [Website](https://tablesnappro.xyz/contextpack.html) · [Repo](https://github.com/dingrui19961202-web/contextpack-vsx) |
+| **RulesGuard VSX** | Open VSX (Cursor / Windsurf / VS Code) | Real-time security scanner for `.cursorrules`, `.mdc`, `CLAUDE.md`, `AGENTS.md` & `SKILL.md` — catches invisible Unicode tag smuggling, BiDi overrides & secret-exfiltration rules | [Open VSX](https://open-vsx.org/extension/tablesnap-studio/rulesguard-ai-security) · [Website](https://tablesnappro.xyz/rulesguard.html) · [Repo](https://github.com/dingrui19961202-web/rulesguard-vsx) |
 
-💎 **[TableSnap Studio All-Access Pass — $29.99 One-Time Lifetime](https://www.creem.io/product/prod_6e65iaefnTEux23nBBGNTg)** unlocks all 8 Pro tools + all future studio releases on up to 5 devices.
+💎 **[TableSnap Studio All-Access Pass — $29.99 One-Time Lifetime](https://www.creem.io/product/prod_6e65iaefnTEux23nBBGNTg)** unlocks all 9 Pro tools + all future studio releases on up to 5 devices.
 
 ---
 
